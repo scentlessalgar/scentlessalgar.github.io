@@ -51,8 +51,8 @@
   .bugx{position:relative;flex:none;display:inline-flex}
   .bugx::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:3px;border-radius:2px;background:#ffb3ec;box-shadow:0 0 3px #ff6ad5,0 0 9px #ff3fc4;transform:rotate(-40deg)}
   .egg svg{filter:drop-shadow(0 0 3px #7fe7ff) drop-shadow(0 0 9px #28c8ff);flex:none}
-  .grid > *,.toprow > *,#brand,#brand .bulb,#brand h1,#brand .soft{transition:opacity .4s,visibility 0s,background-color .4s,border-color .4s}
-  body.lights-off .grid > :not(.toprow),body.lights-off .toprow > :not(#brand),body.lights-off #brand .bulb,body.lights-off #brand h1,body.lights-off #brand .soft{opacity:0;visibility:hidden;transition:opacity .4s,visibility 0s .4s}
+  .foot,.grid > *,.toprow > *,#brand,#brand .bulb,#brand h1,#brand .soft{transition:opacity .4s,visibility 0s,background-color .4s,border-color .4s}
+  body.lights-off .foot,body.lights-off .grid > :not(.toprow),body.lights-off .toprow > :not(#brand),body.lights-off #brand .bulb,body.lights-off #brand h1,body.lights-off #brand .soft{opacity:0;visibility:hidden;transition:opacity .4s,visibility 0s .4s}
   body.lights-off #brand{background-color:transparent !important;border-color:transparent !important}
   @media (prefers-reduced-motion:reduce){.neon{animation:none}#brand.flick *{animation:none !important}.egg,.switch b,.switch em{transition:none}}
   @media (max-width:700px){ .span2{grid-column:auto !important} .toprow{grid-template-columns:1fr !important} h1{font-size:46px !important} .egg{gap:12px;margin:16px 0} .egg svg{width:54px;height:54px} .egg-text{font-size:21px} #brand .switch{transform:scale(.8)} }
@@ -169,6 +169,7 @@
         </div>
       </div>
     </div>
+    <footer class="foot" style="margin-top: 48px; padding-top: 20px; border-top: 1px solid #2a1a33; text-align: center; font-size: 14px; color: #8f7a9a">© 2026 Alex McGuire · <a href="/privacy.html" style="color: #c9b3d6">Privacy</a></footer>
   </div>
 </div>
 <script>
@@ -185,5 +186,6 @@
   });
 })();
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f19d583e06dd4f3abf81c1a82eb45406"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
